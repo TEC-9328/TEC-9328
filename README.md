@@ -1,16 +1,22 @@
-## Hi there 👋
+# Theo Scantlebury
 
-<!--
-**TEC-9328/TEC-9328** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technical Writer | IT Support Professional | Documentation Specialist
 
-Here are some ideas to get you started:
+## Portfolio
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📄 Technical Writing Portfolio:
+https://github.com/TEC-9328/technical-writing-portfolio
+
+## Skills
+
+- Technical Writing
+- Knowledge Base Documentation
+- Troubleshooting Guides
+- Microsoft Office
+- Windows Support
+- End User Documentation
+
+## Contact
+
+LinkedIn: [Your LinkedIn]
+Email: [Your Email]
